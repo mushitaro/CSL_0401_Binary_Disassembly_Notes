@@ -1,5 +1,7 @@
 CSL '0401' Binary Disassembly Notes
 ======
+English | [日本語](README.ja.md)
+
 ## Welcome
 Welcome to this project which seeks to progress the understanding of the CSL '0401' program binary.
 
